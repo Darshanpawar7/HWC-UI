@@ -2196,6 +2196,8 @@
             "playDeclaration": "ಘೋಷಣೆಯನ್ನು ಪ್ಲೇ ಮಾಡಿ (ಐಚ್ಛಿಕ)",
             "stopDeclaration": "ನಿಲ್ಲಿಸಿ",
             "recordAgreement": "ರೋಗಿಯು ಒಪ್ಪುತ್ತೇನೆ ಎಂದು ಹೇಳುವುದನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ, ಅಥವಾ ರೆಕಾರ್ಡಿಂಗ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+            "recordingRequired": "ಕಡ್ಡಾಯ",
+            "maxFileSize": "ಗರಿಷ್ಠ ಫೈಲ್ ಗಾತ್ರ: {max} MB",
             "pendingDeclaration": "ಘೋಷಣೆಗೆ ಒಪ್ಪಿಗೆ ನೀಡಬೇಕು",
             "pendingRecording": "ರೋಗಿಯ ಒಪ್ಪಿಗೆಯನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ",
             "voiceTooShortMin": "ರೆಕಾರ್ಡಿಂಗ್ ಕನಿಷ್ಠ {min} ಸೆಕೆಂಡುಗಳಷ್ಟಿರಬೇಕು",
